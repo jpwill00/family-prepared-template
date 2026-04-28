@@ -1,0 +1,32 @@
+version: 1.0.0
+content_areas:
+  - path: first-aid
+    title: First Aid
+    content_type: article_collection
+  - path: communications
+    title: Communications
+    content_type: article_collection
+  - path: water
+    title: Water
+    content_type: article_collection
+  - path: food
+    title: Food & Nutrition
+    content_type: article_collection
+  - path: shelter
+    title: Shelter & Warmth
+    content_type: article_collection
+  - path: evacuation
+    title: Evacuation
+    content_type: article_collection
+  - path: documents
+    title: Important Documents
+    content_type: article_collection
+  - path: power
+    title: Power & Lighting
+    content_type: article_collection
+  - path: pets
+    title: Pets & Animals
+    content_type: article_collection
+  - path: mental-health
+    title: Mental Health & Stress
+    content_type: article_collection
